@@ -4,21 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="google-site-verification" content="g_8k3YzX5mG6M8ONVkLZ7JO_XCqun8wdcu9lAk2osSc" />
-  <title>Sound 4 Relax — Privacy Policy, Terms &amp; Support</title>
-  <meta name="description" content="Sound 4 Relax official legal &amp; support page: 100% offline relaxation, sleep sounds &amp; HD atmospheres.">
+  <title>Sound 4 Relax — Free Offline Sleep &amp; Nature Sounds (Android Beta)</title>
+  <meta name="description" content="Sound 4 Relax: 60 seamless offline nature sounds, multi-track mixer &amp; 35 HD atmospheres. Zero ads, 100% offline. Join the free Google Play Beta.">
   <style>
-    :root { --bg:#081510; --card:#10231b; --gold:#e7d5a8; --green:#8ee070; --text:#f3f0e6; --muted:#a6bdb1; --border:rgba(231,213,168,.18); }
+    :root { --bg:#081510; --card:#10231b; --gold:#e7d5a8; --gold-strong:#eab740; --green:#8ee070; --text:#f3f0e6; --muted:#a6bdb1; --border:rgba(231,213,168,.20); }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(circle at 50% 0%,#153125 0%,var(--bg) 55%); color:var(--text); line-height:1.65; }
-    header { text-align:center; padding:42px 20px 28px; border-bottom:1px solid var(--border); }
-    header img { height:76px; max-width:80vw; object-fit:contain; }
-    nav { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:16px; }
-    nav a, .lang-btn { color:var(--gold); text-decoration:none; font-size:14px; font-weight:600; padding:6px 12px; border:1px solid var(--border); border-radius:10px; background:rgba(16,35,27,.75); cursor:pointer; }
-    main { max-width:860px; margin:0 auto; padding:28px 18px 60px; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(circle at 50% 0%,#163528 0%,var(--bg) 58%); color:var(--text); line-height:1.65; }
+    header { text-align:center; padding:38px 20px 26px; border-bottom:1px solid var(--border); }
+    header img { height:78px; max-width:82vw; object-fit:contain; }
+    nav { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:16px; }
+    nav a, .lang-btn { color:var(--gold); text-decoration:none; font-size:13.5px; font-weight:600; padding:6px 13px; border:1px solid var(--border); border-radius:10px; background:rgba(16,35,27,.78); cursor:pointer; }
+    nav a.nav-beta { background:rgba(234,183,64,.18); border-color:rgba(234,183,64,.55); color:#f8e6b4; }
+    main { max-width:860px; margin:0 auto; padding:26px 16px 60px; }
     section { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; margin-bottom:22px; }
     h1,h2 { color:var(--gold); margin-top:0; }
     h3 { color:var(--green); font-size:16px; margin-top:18px; }
     code { background:rgba(0,0,0,.3); padding:2px 6px; border-radius:6px; color:var(--gold); }
+
+    /* Beta Access Hero Card */
+    .beta-card {
+      background:linear-gradient(155deg, rgba(22,56,42,.96) 0%, rgba(11,29,22,.98) 100%);
+      border:1.5px solid rgba(234,183,64,.48);
+      box-shadow:0 18px 46px rgba(0,0,0,.42);
+      position:relative;
+      overflow:hidden;
+    }
+    .beta-badge {
+      display:inline-block;
+      background:rgba(234,183,64,.20);
+      border:1px solid rgba(234,183,64,.62);
+      color:#f9e6b3;
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.6px;
+      padding:5px 13px;
+      border-radius:999px;
+      margin-bottom:12px;
+    }
+    .beta-title { font-size:24px; line-height:1.25; margin:0 0 10px; color:#f8ebd0; }
+    .beta-chips { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 20px; }
+    .beta-chip {
+      font-size:12.5px; font-weight:600; color:#d8efe2;
+      background:rgba(8,21,16,.55); border:1px solid rgba(142,224,112,.28);
+      padding:5px 11px; border-radius:999px;
+    }
+    .steps-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+    @media (max-width:680px) { .steps-grid { grid-template-columns:1fr; } }
+    .step-box {
+      background:rgba(7,20,15,.62);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:16px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .step-num { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; color:var(--gold); margin-bottom:4px; }
+    .step-desc { font-size:13.5px; color:var(--muted); margin:0 0 14px; }
+    .btn-primary, .btn-green {
+      display:block; text-align:center; text-decoration:none; font-weight:700; font-size:15px;
+      padding:13px 16px; border-radius:12px; transition:transform .12s ease, opacity .12s ease;
+    }
+    .btn-primary { background:var(--gold-strong); color:#091a13; }
+    .btn-green { background:var(--green); color:#081c14; }
+    .btn-primary:hover, .btn-green:hover { transform:translateY(-1px); opacity:.95; }
+    .beta-note {
+      margin:16px 0 0; font-size:13px; color:#b9cfc3;
+      background:rgba(0,0,0,.22); border-left:3px solid var(--gold-strong);
+      padding:10px 13px; border-radius:8px;
+    }
+    .yt-link {
+      display:inline-flex; align-items:center; gap:8px; margin-top:14px;
+      color:var(--gold); text-decoration:none; font-weight:600; font-size:14px;
+    }
+    .yt-link:hover { text-decoration:underline; }
+
     footer { text-align:center; color:var(--muted); font-size:13px; padding:20px; border-top:1px solid var(--border); }
     [data-lang="en"] { display:none; }
     body.en [data-lang="ro"] { display:none; }
@@ -28,19 +88,84 @@
 <body>
   <header>
     <img src="logo.png" alt="Sound 4 Relax">
-    <p style="color:var(--muted);margin:10px 0 0;">100% Offline Relaxation, Natural Sounds &amp; HD Atmospheres • Ad-Free</p>
+    <p style="color:var(--muted);margin:10px 0 0;">60 Offline Natural Sounds • 35 Living HD Atmospheres • 100% Ad-Free</p>
     <nav>
+      <a href="#beta" class="nav-beta">Android Beta (Free)</a>
       <a href="#privacy">Privacy Policy</a>
       <a href="#terms">Terms &amp; Conditions</a>
       <a href="#contact">Contact</a>
       <button class="lang-btn" type="button" onclick="document.body.classList.toggle('en')">RO / EN</button>
     </nav>
   </header>
+
   <main>
+    <!-- FREE ANDROID BETA ACCESS CARD -->
+    <section id="beta" class="beta-card">
+      <div data-lang="ro">
+        <span class="beta-badge">ACCES BETA GRATUIT • GOOGLE PLAY (ANDROID)</span>
+        <h1 class="beta-title">Descarcă Sound 4 Relax gratuit înainte de lansarea oficială</h1>
+        <p style="margin:0;color:#d6e6dd;">Aplicația este în ultimele zile de testare privată pe Google Play. O poți instala gratuit în <strong>20 de secunde</strong>, urmând exact cei 2 pași de mai jos (cu același cont Google ca pe Play Store):</p>
+        <div class="beta-chips">
+          <span class="beta-chip">60 Sunete Naturale</span>
+          <span class="beta-chip">35 Atmosfere Video HD</span>
+          <span class="beta-chip">Mixer Multi-Track &amp; Timer</span>
+          <span class="beta-chip">0 Reclame • 100% Offline</span>
+        </div>
+        <div class="steps-grid">
+          <div class="step-box">
+            <div>
+              <div class="step-num">Pasul 1 — Acces în grup (5 secunde)</div>
+              <p class="step-desc">Deschide grupul Google și apasă <strong>„Alătură-te grupului”</strong> pentru a primi automat acces la versiunea de pe Google Play.</p>
+            </div>
+            <a class="btn-primary" href="https://groups.google.com/g/sound4relax-testers" target="_blank" rel="noopener">1. Alătură-te grupului Google &rarr;</a>
+          </div>
+          <div class="step-box">
+            <div>
+              <div class="step-num">Pasul 2 — Instalare Google Play</div>
+              <p class="step-desc">După ce ai intrat în grup, apasă <strong>„Devino tester”</strong> și apoi <strong>„Descarcă de pe Google Play”</strong>.</p>
+            </div>
+            <a class="btn-green" href="https://play.google.com/apps/testing/com.sound4relax.app" target="_blank" rel="noopener">2. Devino tester &amp; Descarcă &rarr;</a>
+          </div>
+        </div>
+        <p class="beta-note">💡 <strong>Sfat important:</strong> Dacă ai deschis această pagină din TikTok, Facebook sau Instagram, apasă meniul (<code>⋮</code>) și alege <strong>„Deschide în Chrome”</strong> ca să fii deja conectat cu contul tău Google din Play Store. Păstrează aplicația instalată ~20 de zile pentru a susține lansarea oficială!</p>
+        <a class="yt-link" href="https://www.youtube.com/watch?v=z97-lLz6skY" target="_blank" rel="noopener">&#9654; Vezi prezentarea video oficială (36s, sunet real)</a>
+      </div>
+
+      <div data-lang="en">
+        <span class="beta-badge">FREE EARLY ACCESS • GOOGLE PLAY (ANDROID)</span>
+        <h1 class="beta-title">Try Sound 4 Relax free before the public launch</h1>
+        <p style="margin:0;color:#d6e6dd;">Sound 4 Relax is currently in private Google Play closed testing. Install it completely free in <strong>20 seconds</strong> by completing the 2 steps below (using your Google Play account):</p>
+        <div class="beta-chips">
+          <span class="beta-chip">60 Natural Sounds</span>
+          <span class="beta-chip">35 Living HD Scenes</span>
+          <span class="beta-chip">Multi-Track Mixer &amp; Timer</span>
+          <span class="beta-chip">Zero Ads • 100% Offline</span>
+        </div>
+        <div class="steps-grid">
+          <div class="step-box">
+            <div>
+              <div class="step-num">Step 1 — Unlock Beta Access (5 sec)</div>
+              <p class="step-desc">Open the Google Group and tap <strong>“Join group”</strong> to automatically unlock the official Google Play download.</p>
+            </div>
+            <a class="btn-primary" href="https://groups.google.com/g/sound4relax-testers" target="_blank" rel="noopener">1. Join Google Group &rarr;</a>
+          </div>
+          <div class="step-box">
+            <div>
+              <div class="step-num">Step 2 — Install from Google Play</div>
+              <p class="step-desc">Once you joined the group, tap <strong>“Become a tester”</strong> and then <strong>“Download it on Google Play”</strong>.</p>
+            </div>
+            <a class="btn-green" href="https://play.google.com/apps/testing/com.sound4relax.app" target="_blank" rel="noopener">2. Become a Tester &amp; Download &rarr;</a>
+          </div>
+        </div>
+        <p class="beta-note">💡 <strong>Quick tip:</strong> If you opened this page inside TikTok, Facebook, or Instagram, tap the menu (<code>⋮</code>) and choose <strong>“Open in Chrome”</strong> so you are signed in with your Google Play account. Please keep the app installed for ~20 days to help us reach public launch!</p>
+        <a class="yt-link" href="https://www.youtube.com/watch?v=z97-lLz6skY" target="_blank" rel="noopener">&#9654; Watch the official 36s app preview video</a>
+      </div>
+    </section>
+
     <section id="privacy">
       <div data-lang="ro">
         <h2>Politica de Confidențialitate</h2>
-        <p><strong>Ultima actualizare:</strong> 2026-12-12 • <strong>Package ID:</strong> <code>com.sound4relax.app</code></p>
+        <p><strong>Ultima actualizare:</strong> 2026-12-20 • <strong>Package ID:</strong> <code>com.sound4relax.app</code></p>
         <h3>1. Funcționare 100% Offline</h3>
         <p>Sound 4 Relax rulează integral offline. Versiunea Android comercială nu solicită permisiunea <code>INTERNET</code>, nu include reclame și nu transmite date personale către servere externe.</p>
         <h3>2. Stocare locală &amp; Statistici opționale</h3>
@@ -50,7 +175,7 @@
       </div>
       <div data-lang="en">
         <h2>Privacy Policy</h2>
-        <p><strong>Last updated:</strong> 2026-12-12 • <strong>Package ID:</strong> <code>com.sound4relax.app</code></p>
+        <p><strong>Last updated:</strong> 2026-12-20 • <strong>Package ID:</strong> <code>com.sound4relax.app</code></p>
         <h3>1. 100% Offline Operation</h3>
         <p>Sound 4 Relax works completely offline. The commercial Android release does not request the <code>INTERNET</code> permission, contains zero ads, and transmits no personal data to external servers.</p>
         <h3>2. Local Storage &amp; Optional Statistics</h3>
@@ -59,6 +184,7 @@
         <p>You can export (JSON) or permanently delete all local data anytime in <strong>Settings → Privacy &amp; Data</strong> or by uninstalling the app.</p>
       </div>
     </section>
+
     <section id="terms">
       <div data-lang="ro">
         <h2>Termeni și Condiții</h2>
@@ -71,6 +197,7 @@
         <p>Sound 4 Relax is designed solely for relaxation, rest, and ambient atmosphere. It is <strong>not a medical device</strong> and makes no promises to cure or treat insomnia, anxiety, depression, or any medical condition. Never use sleep/relaxation audio while driving and avoid prolonged high-volume listening.</p>
       </div>
     </section>
+
     <section id="contact">
       <h2>Contact &amp; Support</h2>
       <p><strong>Developer:</strong> Dobre Tiberiu</p>
@@ -79,5 +206,13 @@
     </section>
   </main>
   <footer>© 2026 Dobre Tiberiu — Sound 4 Relax • All rights reserved.</footer>
+  <script>
+    (function(){
+      var lang = (navigator.language || '').toLowerCase();
+      if (lang && lang.indexOf('ro') !== 0) {
+        document.body.classList.add('en');
+      }
+    })();
+  </script>
 </body>
 </html>
